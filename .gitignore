@@ -1,0 +1,28 @@
+# Binarios compilados
+main
+*.exe
+*.out
+*.app
+
+# Archivos objeto compilados (sin ignorar los modelos 3D .obj)
+*.o
+*.obj
+!Modelos/
+!Modelos/**/
+!Modelos/**/*.obj
+
+# Carpetas de compilación e IDE
+build/
+cmake-build-*/
+out/
+.cache/
+
+# Archivos temporales y del sistema operativo
+*.tmp
+*.swp
+*.swo
+*~
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
